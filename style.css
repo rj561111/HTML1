@@ -1,0 +1,37 @@
+@keyframes color-change {
+  0%   { color: blue; }
+  50%  { color: red; }
+  100% { color: blue; }
+}
+body{
+    background-color:#5988FF;
+    padding: 5px;
+    font-family: Inter;
+    color: #D6FF6B;
+    font-size: 15px;
+}
+h1{
+    color: #D6FF6B;
+    
+}
+h1:hover{
+    animation: color-change 3s infinite;
+}
+li{
+    color:black;
+}
+ul{
+   background-color: #FFFF; 
+   padding: 20px;
+   margin: 10px;
+   list-style: none;
+   border-radius: 7px;
+}
+li{
+    margin-bottom: 10px;
+}
+img{
+    width: 100%;
+    border-radius: 17px;
+    border: 5px solid #FD98FB;
+}
